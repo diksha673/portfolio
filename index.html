@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Visual Strategist</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --brand-blue: #0284c7;
+            --brand-green: #22c55e;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            text-align: center;
+            padding: 5rem 2rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            border-left: 5px solid var(--brand-blue);
+            padding-left: 1rem;
+            margin-bottom: 2rem;
+            margin-top: 4rem;
+            color: #1e293b;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .portfolio-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s ease;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-container {
+            background: #e2e8f0;
+            width: 100%;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.25rem 0.7rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-tag.marketing { background: #dcfce7; color: #15803d; }
+        .card-tag.corporate { background: #f1f5f9; color: #475569; }
+
+        .portfolio-card h3 {
+            margin: 0.5rem 0;
+            font-size: 1.3rem;
+        }
+
+        .portfolio-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .strategy-box {
+            background: #f8fafc;
+            border-top: 1px solid #e2e8f0;
+            padding: 1rem 1.5rem;
+            font-size: 0.85rem;
+        }
+
+        .strategy-box strong {
+            color: var(--brand-blue);
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: #0f172a;
+            color: #94a3b8;
+            margin-top: 5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CREATIVE PORTFOLIO</h1>
+        <p>Visual Strategist & Designer | Case Study: VidyutSetu Campaigns</p>
+    </header>
+
+    <div class="container">
+
+        <!-- SECTION 1 -->
+        <h2 class="section-title">🚀 Conceptual & Pop Culture Marketing</h2>
+        <div class="portfolio-grid">
+            
+            <div class="portfolio-card">
+                <div class="image-container">
+                    <!-- Replace with your image file name e.g. baccha_hia_tu_mera_25-03-2026.jpg -->
+                    <img src="baccha_hia_tu_mera_25-03-2026.jpg" alt="Bachcha Hai Tu Mera Campaign">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Pop Culture / Humor</span>
+                    <h3>"Bachcha Hai Tu Mera" Banner</h3>
+                    <p>Breaking industry monotony by tapping into highly relatable, localized humor to spark immediate consumer engagement.</p>
+                </div>
+                <div class="strategy-box">
+                    <strong>Strategy:</strong> Uses bold typography paired with warm, golden accents to position premium hardware as an approachable lifestyle upgrade.
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="image-container">
+                    <!-- Replace with your image file name e.g. baad_mai_02-05-2026__1_.jpg -->
+                    <img src="baad_mai_02-05-2026__1_.jpg" alt="Baad Mai Split Screen Campaign">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Concept Art</span>
+                    <h3>"Baad Mai?" Split-Screen Contrast</h3>
+                    <p>Combating consumer procrastination through impactful "Before vs. After" visual storytelling.</p>
+                </div>
+                <div class="strategy-box">
+                    <strong>Strategy:</strong> Juxtaposes a bleak, industrial landscape against a bright, sustainable solar ecosystem to induce soft urgency (FOMO).
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SECTION 2 -->
+        <h2 class="section-title">📈 Direct Response & Lead Gen Ads</h2>
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <div class="image-container">
+                    <img src="1_english.jpg" alt="Electricity Bill Hook Ad">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag marketing">Performance Ad</span>
+                    <h3>The Bill Saver Hook</h3>
+                    <p>A high-CTR social media ad layout explicitly targeting the residential consumer's biggest recurring pain point.</p>
+                </div>
+                <div class="strategy-box">
+                    <strong>Strategy:</strong> Employs structured visual hierarchy with a distinct highlight grid for core trust badges and a highly prominent CTA block.
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="image-container">
+                    <img src="5_english.jpg" alt="Government Subsidy Ad">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag marketing">Performance Ad</span>
+                    <h3>Government Subsidy Framework</h3>
+                    <p>An incentive-driven creative meant to convert warm prospects by highlighting concrete monetary benefits.</p>
+                </div>
+                <div class="strategy-box">
+                    <strong>Strategy:</strong> Blends human emotion (trustworthy family portrait) with strategic color blocking to draw direct attention to savings statistics.
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SECTION 3 -->
+        <h2 class="section-title">📊 Technical Infographics & Corporate Collateral</h2>
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <div class="image-container">
+                    <img src="2_english.jpg" alt="Bifacial Module Technical Banner">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag corporate">B2B / Infographic</span>
+                    <h3>Hardware Showcase Infographics</h3>
+                    <p>Converting technical specifications and data sheets into clean, effortlessly scannable marketing assets.</p>
+                </div>
+                <div class="strategy-box">
+                    <strong>Strategy:</strong> Utilizes a symmetrical grid paired with sharp iconography to present product features cleanly without cluttering the canvas.
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="image-container">
+                    <img src="1_pager.jpg" alt="Brand One-Pager Brochure">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag corporate">Print / Corporate</span>
+                    <h3>Comprehensive Brand One-Pager</h3>
+                    <p>A multifaceted marketing brochure mapped out to present the brand's ecosystem comprehensively to investors and clients.</p>
+                </div>
+                <div class="strategy-box">
+                    <strong>Strategy:</strong> Implements a solid multi-column data hierarchy grid balancing corporate identity, trusted partner logos, and financial pathways.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Portfolio Case Study. Created natively to demonstrate visual strategy alignment.</p>
+    </footer>
+
+</body>
+</html>
